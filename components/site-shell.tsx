@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { useState } from 'react'
 import { Menu, X } from 'lucide-react'
-import { ArrowMark, routeLinks, ShineLogo } from './shine-logo'
+import { ArrowMark, officialLogoPath, routeLinks, ShineLogo } from './shine-logo'
 
 export function SiteHeader({ dark = false }: { dark?: boolean }) {
   const [open, setOpen] = useState(false)
@@ -23,7 +23,7 @@ export function SiteFooter() {
 }
 
 export function PageIntro({ eyebrow, title, children }: { eyebrow: string; title: React.ReactNode; children: React.ReactNode }) {
-  return <section className="page-hero"><SiteHeader dark /><div className="shell page-hero-content"><p className="section-label"><span />{eyebrow}</p><h1>{title}</h1><p className="page-hero-copy">{children}</p></div></section>
+  return <section className="page-hero"><SiteHeader dark /><img className="page-hero-seal" src={officialLogoPath} alt="" aria-hidden="true" /><div className="shell page-hero-content"><p className="section-label"><span />{eyebrow}</p><h1>{title}</h1><p className="page-hero-copy">{children}</p></div></section>
 }
 
 export function CtaBand({ title = <>Good change<br /><em>needs good company.</em></>, href = '/contact#site-chat' }: { title?: React.ReactNode; href?: string }) {

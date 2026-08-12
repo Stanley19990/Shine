@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { useState } from 'react'
 import { ArrowDownRight, ArrowRight, ArrowUpRight as ArrowUpRightIcon, Check, Menu, X } from 'lucide-react'
-import { routeLinks, ShineLogo } from '@/components/shine-logo'
+import { officialLogoPath, routeLinks, ShineLogo } from '@/components/shine-logo'
 
 const impactAreas = [
   ['People', 'Back leaders and communities with the agency to shape what comes next.', '01', '/what-we-do#focus-areas'],
@@ -58,6 +58,7 @@ export default function Page() {
           </button>
         </header>
         <div className="hero-content shell">
+          <img className="hero-brand-seal" src={officialLogoPath} alt="" aria-hidden="true" />
           <SectionLabel>People / Ideas / Possibility</SectionLabel>
           <h1>Empowering people.<br /><em>Building futures.</em><br />Transforming communities.</h1>
           <div className="hero-bottom">
